@@ -1,0 +1,6 @@
+gradio==4.27.0
+gunicorn==21.2.0
+requests
+pandas
+beautifulsoup4
+pydub
